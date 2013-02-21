@@ -1,5 +1,8 @@
 Welcome to the release notes for this Framework. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.4
+Updated to use new folder creation API methods.
+
 # v0.1.3
 Updated the manifest constraints to require core version 0.12.5
 
@@ -22,6 +25,8 @@ proper baseline release.
 
 # v0.0.1
 Test Release
+
+
 
 
 
