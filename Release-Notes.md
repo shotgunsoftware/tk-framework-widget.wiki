@@ -1,5 +1,13 @@
 Welcome to the release notes for this Framework. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.5
+Fixed a unicode bug relating to the search box.
+
+*Details:*
+The widget would throw exceptions whenever unicode characters would be entered into
+the search box, and the search would fail. This bug fix resolves this problem and
+the search box also supports unicode characters.
+
 # v0.1.4
 Updated to use new folder creation API methods.
 
@@ -25,6 +33,8 @@ proper baseline release.
 
 # v0.0.1
 Test Release
+
+
 
 
 
