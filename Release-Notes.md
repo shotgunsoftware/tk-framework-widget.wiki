@@ -1,5 +1,8 @@
 Welcome to the release notes for this Framework. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.17
+Fixed issue with Worker thread continuing to use Qt objects after they had been deleted which could result in severe instability
+
 # v0.1.16
 Screenshot capture is now run on a seperate thread so that the OS doesn't think the application has hung
 
@@ -66,6 +69,8 @@ proper baseline release.
 
 # v0.0.1
 Test Release
+
+
 
 
 
