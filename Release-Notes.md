@@ -1,5 +1,14 @@
 Welcome to the release notes for this Framework. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.0
+**2020-Sep-30**
+
+Updated the API of the Worker class.
+
+*Details:*
+
+The Worker class QT signals work_completed and work_failure must be accessed through the new Worker class member, `notifier`. For example, worker.work_completed is now worker.notifier.work_completed, and worker.work_failure is now worker.notifier.work_failure.
+
 # v0.2.8
 **2020-Jan-22**
 
