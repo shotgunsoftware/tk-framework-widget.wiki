@@ -1,7 +1,7 @@
 Welcome to the release notes for this Framework. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
 # v1.0.0
-**2020-Sep-30**
+**2020-Oct-05**
 
 Updated the API of the Worker class.
 
