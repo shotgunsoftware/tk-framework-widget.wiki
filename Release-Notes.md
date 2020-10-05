@@ -7,7 +7,7 @@ Updated the API of the Worker class.
 
 *Details:*
 
-The Worker class QT signals work_completed and work_failure must be accessed through the new Worker class member, `notifier`. For example, worker.work_completed is now worker.notifier.work_completed, and worker.work_failure is now worker.notifier.work_failure.
+The Worker class QT signals `work_completed` and `work_failure` must be accessed through the new Worker class member, `notifier`. For example, `worker.work_completed` is now `worker.notifier.work_completed`, and `worker.work_failure` is now `worker.notifier.work_failure`.
 
 # v0.2.8
 **2020-Jan-22**
