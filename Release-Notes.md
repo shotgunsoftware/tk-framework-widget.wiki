@@ -1,5 +1,12 @@
 Welcome to the release notes for this Framework. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.1
+**2024-Sep-9**
+
+* Drop Python 2 compatibility - part 1
+* New Qt UI resource process
+* Fix PNG profile to prevent incorrect sRGB warning
+
 # v1.2.0
 **2024-Mar-26**
 
